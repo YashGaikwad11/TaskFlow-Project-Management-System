@@ -282,13 +282,13 @@ The dashboard provides an overview of projects, tasks, completion progress, and 
 
 Manage projects, view descriptions, monitor project statuses, and organize workspace activities.
 
-![TaskFlow Projects](Screenshots/projects.png)
+![TaskFlow Projects](Screenshots/project.png)
 
 ### 7.3 Task Management
 
 Create, organize, prioritize, and monitor tasks with their respective statuses and due dates.
 
-![TaskFlow Tasks](Screenshots/tasks.png)
+![TaskFlow Tasks](Screenshots/task.png)
 
 ### 7.4 Workspace Settings
 
