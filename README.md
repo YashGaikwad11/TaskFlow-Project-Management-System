@@ -276,31 +276,31 @@ Base URL:
 
 The dashboard provides an overview of projects, tasks, completion progress, and workspace activity.
 
-![TaskFlow Dashboard](screenshots/dashboard.webp)
+![TaskFlow Dashboard](Screenshots/dashboard.png)
 
 ### 7.2 Projects Management
 
 Manage projects, view descriptions, monitor project statuses, and organize workspace activities.
 
-![TaskFlow Projects](screenshots/projects.webp)
+![TaskFlow Projects](Screenshots/projects.png)
 
 ### 7.3 Task Management
 
 Create, organize, prioritize, and monitor tasks with their respective statuses and due dates.
 
-![TaskFlow Tasks](screenshots/tasks.webp)
+![TaskFlow Tasks](Screenshots/tasks.png)
 
 ### 7.4 Workspace Settings
 
 Configure workspace notification preferences.
 
-![TaskFlow Settings](screenshots/settings.webp)
+![TaskFlow Settings](Screenshots/setting.png)
 
 ### 7.5 Help & Support
 
 Access frequently asked questions and guidance for using TaskFlow.
 
-![TaskFlow Help and Support](screenshots/help-support.webp)
+![TaskFlow Help and Support](Screenshots/helpsupport.png)
 
 ---
 
